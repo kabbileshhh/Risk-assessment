@@ -26,7 +26,8 @@ To audit and monitor cloud activity in AWS using AWS CloudTrail by viewing and a
 
 **Screenshot 1: AWS CloudTrail Dashboard**
 
-<img width="1600" height="709" alt="image" src="https://github.com/user-attachments/assets/22717754-37ac-4fb5-a34f-e799ab0a51db" />
+<img width="1366" height="652" alt="Screenshot 2026-12-10 053208" src="https://github.com/user-attachments/assets/15cd3bd0-1f0c-40b7-8af4-38815c5e2c1d" />
+
 
 
 ### Step 2: Open Event History
@@ -48,7 +49,8 @@ The Event History page may display the following information:
 
 <!-- Add Screenshot 2 here -->
 
-<img width="1600" height="709" alt="image" src="https://github.com/user-attachments/assets/6859f8e9-5613-42f2-8921-f07dcbd0a35a" />
+<img width="1163" height="656" alt="Screenshot 2026-12-10 053344" src="https://github.com/user-attachments/assets/bd690c95-92de-4205-948e-1e210cf67c8e" />
+
 
 
 ---
@@ -94,7 +96,8 @@ The `CreateBucket` event indicates that an Amazon S3 bucket creation operation o
 **Screenshot 3: CreateBucket Event Details**
 
 <!-- Add Screenshot 3 here -->
-<img width="1600" height="717" alt="image" src="https://github.com/user-attachments/assets/1bcbc1c5-9759-4c97-90a9-f82ab0b993c5" />
+<img width="1147" height="657" alt="Screenshot 2026-12-10 053552" src="https://github.com/user-attachments/assets/4206b6a8-e4ed-46df-ad7b-138c6734ce22" />
+
 
 
 ---
@@ -131,7 +134,8 @@ This event is associated with Amazon EC2.
 **Screenshot 4: Second CloudTrail Event Details**
 
 <!-- Add Screenshot 4 here -->
-<img width="1600" height="706" alt="image" src="https://github.com/user-attachments/assets/687cfcfa-54fa-4f74-8278-dcbd72e51a16" />
+<img width="1153" height="653" alt="Screenshot 2026-12-10 053717" src="https://github.com/user-attachments/assets/7f434916-3442-4335-80e0-b3ca8789eca1" />
+
 
 
 ---
