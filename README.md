@@ -1,6 +1,6 @@
 # EXPERIMENT 5: Auditing Cloud Activity Using AWS CloudTrail
-## Developed by : TEJASHREE SS
-## Register No. : 212224100058
+## Developed by : KABBILESH S 
+## Register No. : 212225240063
 ## Objective
 
 To audit and monitor cloud activity in AWS using AWS CloudTrail by viewing and analyzing recorded AWS events and identifying important audit information such as user identity, event name, event time, AWS service, region, and operation status.
